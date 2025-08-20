@@ -1,0 +1,5 @@
+/* Enter your custom styles here */
+[id$="---Grid--RespTable"] {
+    height: 55vh;
+    overflow-y: auto;
+}
